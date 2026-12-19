@@ -1,4 +1,4 @@
 {
-  "manifest": "{\"version\":\"1.8.0\",\"date\":\"12월 20일\",\"headline\":\"업데이트가 더 쉬워졌어요\",\"notes\":[\"다시 시작을 누르면 CCCS 디자인의 설치 창이 떠서 파일 검사, 새 버전 준비, 다시 켜기를 차례로 보여줘요.\",\"업데이트를 받는 동안 아래쪽 바에 진행 상황이 보이고, 업데이트 창에서 받은 크기와 남은 시간을 볼 수 있어요.\",\"업데이트가 CCCS 안에서만 이루어져서, 다시 시작이 안 되던 문제를 고쳤어요.\"],\"electron\":\"45.8.2\",\"asar\":{\"path\":\"updates/app-1.8.0.asar\",\"size\":2558335,\"sha256\":\"4f8538e7e0bb84bcbfa3a3665b8d8ba6545e024196c84586d8e34428c4b2b1f9\"}}",
-  "sig": "YEAo7d1KSccehLGx6Spmb/+2aFt7UCosQ4UM5xMGalGPjL0bed4pcGVEHHqvsOCcw+6aBAfQ0nNxU4ful+ffCA=="
+  "manifest": "{\"version\":\"1.8.1\",\"date\":\"12월 20일\",\"headline\":\"세로 독 버튼과 오류 수정\",\"notes\":[\"아래쪽 바에 '세로 독' 버튼이 생겼어요. 누르면 CCCS가 세로로 접히면서 사이드 독으로 바뀌고, 독 맨 위 CCCS 로고를 누르면 다시 펼쳐져요.\",\"게임이나 앱을 감지할 때 오류 창이 뜨던 문제를 고쳤어요.\",\"시작 애니메이션 소리가 로고 움직임과 같은 박자에 나오도록 맞췄어요.\"],\"electron\":\"45.8.2\",\"asar\":{\"path\":\"updates/app-1.8.1.asar\",\"size\":2573999,\"sha256\":\"834f2170062b04e6a5fcb32a609add43c86ac60ace134299579ad45917a8887a\"}}",
+  "sig": "oJ8L2ShcWCUUbcjd21QdlVMbd9w4TDpKTWQs2EGsn4ThRScI/d4g85XcFtSIQ7rSZCu7bIcEON0umDD5TsQCCA=="
 }
