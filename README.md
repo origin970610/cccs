@@ -1,5 +1,5 @@
 # cccs
-Computer Cental Contral System
+Computer Central Contral System
 
 ## 자동 업데이트
 
