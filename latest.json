@@ -1,4 +1,4 @@
 {
-  "manifest": "{\"version\":\"1.8.2\",\"date\":\"12월 20일\",\"headline\":\"새 업데이트 방식으로 바뀌어요\",\"notes\":[\"이번 한 번만 설치 파일로 새로 설치해 주세요. 그다음부터는 CCCS 안에서 바로 업데이트돼요.\",\"화면 가장자리에 마우스를 대도 사이드 독이 나오지 않던 문제를 고쳤어요.\",\"세로 독 전용 위젯이 생겼어요. 독 아래쪽 + 버튼이나 설정 › 사이드 독에서 추가하고 뺄 수 있어요.\",\"바로가기로 위젯을 추가할 때 Windows 탐색기에 보이는 아이콘을 그대로 가져와요.\"],\"electron\":\"999.0.0\",\"asar\":{\"path\":\"updates/app-1.8.2.asar\",\"size\":2587440,\"sha256\":\"c2d205b37642807ad7e75867862f9bd53808a0aa2272e3c12f8850782f6a82a4\"}}",
-  "sig": "SuCoWAM75m84r8h0l4GS7pu/e+3gVSFbkpeUFY3uWMqBVhBunu74tMlAJyCXkYwnBawtI+lcAwsc0YKkqa/PCA=="
+  "manifest": "{\"version\":\"1.8.3\",\"date\":\"12월 20일\",\"headline\":\"새 업데이트 방식으로 바뀌어요\",\"notes\":[\"이번 한 번만 설치 파일로 새로 설치해 주세요. 그다음부터는 CCCS 안에서 바로 업데이트돼요.\",\"위젯 추가 창에서 파일을 골라도 '추가'가 눌리지 않던 문제를 고쳤어요.\",\"바로가기를 고르면 그 바로가기가 실행하는 프로그램의 아이콘을 가져와요.\",\"설정 › 사이드 독에서 독 크기를 5단계(80%~140%)로 고를 수 있어요.\",\"크기를 바꾸면 독이 잠깐 나와서 바뀐 크기를 보여줘요.\"],\"electron\":\"999.0.0\",\"asar\":{\"path\":\"updates/app-1.8.3.asar\",\"size\":2586295,\"sha256\":\"e2ae704fe245f7304a99645352ffde48990e0861262dd3ecaead8546129e2b8c\"}}",
+  "sig": "c0cd55cxks2S9Y+yBqtbrNF+bJPx210Q3cV0Eu991XR4cpT3f7PHMtslsDV8LD/D02UnDUjYNTxoBNzcssggBQ=="
 }
