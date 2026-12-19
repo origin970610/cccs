@@ -1,4 +1,4 @@
 {
-  "manifest": "{\"version\":\"1.6.0\",\"date\":\"12월 20일\",\"headline\":\"D-day, 자동 업데이트, 화면 크기\",\"notes\":[\"D-day: 시험, 여행, 기념일까지 남은 날을 세어 줘요\",\"새 버전이 나오면 CCCS 안에서 바로 업데이트돼요\",\"창 크기를 모니터에 맞게 5단계로 고를 수 있어요\"],\"electron\":\"45.8.2\",\"asar\":{\"path\":\"updates/app-1.6.0.asar\",\"size\":2474354,\"sha256\":\"b908fd61fc0ea70c6a4200223d582f5a9b6fb556e649df770530b3f71d375678\"}}",
-  "sig": "3Bw5VUM/T0jZsOopqhLJ3QkeqENMF5Sdn8luasLiP1LYbtJjlqREUx2smWRfWiC0HvaNP1YrmjFjJCbVAWKDBA=="
+  "manifest": "{\"version\":\"1.7.0\",\"date\":\"12월 20일\",\"headline\":\"사이드 독이 생겼어요\",\"notes\":[\"화면 오른쪽 끝에 마우스를 잠깐 대면 독이 튀어나와요. 게임, 음악, 인터넷, 내 위젯, D-day, PC 최적화를 CCCS를 열지 않고 바로 쓸 수 있어요.\",\"지금 듣는 노래를 누르면 작은 플레이어가 펼쳐져요.\",\"설정 › 사이드 독에서 끄거나, 왼쪽으로 옮기거나, 항상 보이게 할 수 있어요.\",\"바로가기 파일(.lnk, .url)로 추가한 위젯도 아이콘이 제대로 나와요.\"],\"electron\":\"45.8.2\",\"asar\":{\"path\":\"updates/app-1.7.0.asar\",\"size\":2526905,\"sha256\":\"39e6dacf8147e08c6f7b56d5546b06e34062498253ec30de30f4faa8b3cf7e58\"}}",
+  "sig": "JPBApN8KKrFY0UhyLnDjCOUNEqUy2zXKBULglgfyHLf3iSdJBwjqde/AIiuOZHdwYDDQvBmr+rsMhBLyiWrLBg=="
 }
