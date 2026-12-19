@@ -1,4 +1,4 @@
 {
-  "manifest": "{\"version\":\"1.8.1\",\"date\":\"12월 20일\",\"headline\":\"새 업데이트 방식으로 바뀌어요\",\"notes\":[\"이번 한 번만 설치 파일로 새로 설치해 주세요. 그다음부터는 CCCS 안에서 바로 업데이트돼요.\",\"아래쪽 바에 '세로 독' 버튼이 생겼어요. 누르면 CCCS가 세로로 접히면서 사이드 독으로 바뀌고, 독 맨 위 CCCS 로고를 누르면 다시 펼쳐져요.\",\"게임이나 앱을 감지할 때 오류 창이 뜨던 문제를 고쳤어요.\",\"시작 애니메이션 소리가 로고 움직임과 같은 박자에 나오도록 맞췄어요.\"],\"electron\":\"999.0.0\",\"asar\":{\"path\":\"updates/app-1.8.1.asar\",\"size\":2573999,\"sha256\":\"834f2170062b04e6a5fcb32a609add43c86ac60ace134299579ad45917a8887a\"}}",
-  "sig": "hMxYyrC5BrBtioo9Q51fxftEg2KQcBGJbEyztO2PUcqru4tgKKtKy7CJJ139BjpA6DuEIKFZt1IjcWnvLjd9AA=="
+  "manifest": "{\"version\":\"1.8.2\",\"date\":\"12월 20일\",\"headline\":\"새 업데이트 방식으로 바뀌어요\",\"notes\":[\"이번 한 번만 설치 파일로 새로 설치해 주세요. 그다음부터는 CCCS 안에서 바로 업데이트돼요.\",\"화면 가장자리에 마우스를 대도 사이드 독이 나오지 않던 문제를 고쳤어요.\",\"세로 독 전용 위젯이 생겼어요. 독 아래쪽 + 버튼이나 설정 › 사이드 독에서 추가하고 뺄 수 있어요.\",\"바로가기로 위젯을 추가할 때 Windows 탐색기에 보이는 아이콘을 그대로 가져와요.\"],\"electron\":\"999.0.0\",\"asar\":{\"path\":\"updates/app-1.8.2.asar\",\"size\":2587440,\"sha256\":\"c2d205b37642807ad7e75867862f9bd53808a0aa2272e3c12f8850782f6a82a4\"}}",
+  "sig": "SuCoWAM75m84r8h0l4GS7pu/e+3gVSFbkpeUFY3uWMqBVhBunu74tMlAJyCXkYwnBawtI+lcAwsc0YKkqa/PCA=="
 }
