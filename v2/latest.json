@@ -1,4 +1,4 @@
 {
-  "manifest": "{\"version\":\"1.11.0\",\"date\":\"12월 20일\",\"headline\":\"통합 검색으로 내 PC 프로그램을 바로 켜요\",\"notes\":[\"검색창의 '인터넷' 탭이 '통합'이 됐어요. 프로그램, Windows 설정, 웹사이트, 게임 소식을 한 번에 찾아요.\",\"'롤', '카톡' 같은 별명이나 'ㄴㅅ' 같은 초성으로도 찾고, Enter 한 번이면 켜져요. 폴더 열기도 돼요.\",\"가사가 노래보다 빠르거나 느리면 플레이어에서 0.5초씩 맞출 수 있어요. 곡마다 기억하고, 미니 플레이어와 대기 화면에도 같이 적용돼요.\",\"CCCS 볼륨은 이제 노래가 나오는 앱 소리만 바꿔요. 컴퓨터 전체 소리는 그대로예요.\"],\"electron\":\"45.8.2\",\"asar\":{\"path\":\"updates/app-1.11.0.asar\",\"size\":2872811,\"sha256\":\"be8a6b83f2e23b0cbb661806af17d553f845231a923fcfcef91a2b54beabc3c7\"}}",
-  "sig": "iwmEJEp9mfRnQ9AjHr3TtZRh92+bDq/WAH3X7znopCcPoXTxPWNjWQkhIHd7tJl/voSGkqFUFStfniojZp0ZBA=="
+  "manifest": "{\"version\":\"1.11.1\",\"date\":\"12월 20일\",\"headline\":\"미니 플레이어를 닫고, 크기도 고를 수 있어요\",\"notes\":[\"미니 플레이어 오른쪽 위에 닫기 버튼이 생겼어요. 음악을 끄고 다시 틀거나 설정에서 바꾸면 다시 나와요.\",\"설정 › 음악에서 미니 플레이어 크기를 80%부터 140%까지 5단계로 골라요.\",\"통합 검색: 프로그램, Windows 설정, 웹사이트, 게임 소식을 한 번에 찾아요. '롤', '카톡' 같은 별명과 초성도 돼요.\",\"가사 싱크를 0.5초씩 맞출 수 있고, CCCS 볼륨은 노래가 나오는 앱 소리만 바꿔요.\"],\"electron\":\"45.8.2\",\"asar\":{\"path\":\"updates/app-1.11.1.asar\",\"size\":2876283,\"sha256\":\"0ac6b8183a140bfc273b477c04e98b3a47f21f4ffaf4acef5e784904762d4883\"}}",
+  "sig": "52v2l54TtRTkhappHszc+EfoJ6u8xm1XPcCJEaq2MlwgWfy2hP/7w6seNlvFcat39COZOffrSvEemgOMU9awBA=="
 }
