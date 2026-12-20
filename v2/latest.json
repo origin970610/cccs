@@ -1,4 +1,4 @@
 {
-  "manifest": "{\"version\":\"1.10.1\",\"date\":\"12월 20일\",\"headline\":\"영상에는 미니 플레이어가 뜨지 않아요\",\"notes\":[\"YouTube 영상이나 TVING 드라마처럼 노래가 아닌 걸 볼 때는 미니 플레이어와 노래 배경이 나오지 않아요. 노래로 확인된 곡에서만 나와요.\",\"미니 플레이어: 노래가 나오는 동안 화면 구석에 작은 플레이어가 떠요. 화살표 버튼으로 작은 카드와 펼친 모드를 바꾸고, 끌어서 옮겨요.\",\"곡을 넘기면 표지가 카드처럼 넘어가고, 노래가 나오는 동안 CCCS 화면 뒤에 앨범 색 빛이 흘러요. 설정 › 음악에서 바꿔요.\"],\"electron\":\"45.8.2\",\"asar\":{\"path\":\"updates/app-1.10.1.asar\",\"size\":2821312,\"sha256\":\"55efec523c71cfccfd1f976a6f2ae6e6119eada3dae46b077a0a0e4fef5d730e\"}}",
-  "sig": "pHiT7R40NT6/tImdZm3qq6u2neKIEjtix2W07ChBp52dpaLowlaHnsjExyng/mUR2yz0gb6KPjNioFnLgHLvDA=="
+  "manifest": "{\"version\":\"1.11.0\",\"date\":\"12월 20일\",\"headline\":\"통합 검색으로 내 PC 프로그램을 바로 켜요\",\"notes\":[\"검색창의 '인터넷' 탭이 '통합'이 됐어요. 프로그램, Windows 설정, 웹사이트, 게임 소식을 한 번에 찾아요.\",\"'롤', '카톡' 같은 별명이나 'ㄴㅅ' 같은 초성으로도 찾고, Enter 한 번이면 켜져요. 폴더 열기도 돼요.\",\"가사가 노래보다 빠르거나 느리면 플레이어에서 0.5초씩 맞출 수 있어요. 곡마다 기억하고, 미니 플레이어와 대기 화면에도 같이 적용돼요.\",\"CCCS 볼륨은 이제 노래가 나오는 앱 소리만 바꿔요. 컴퓨터 전체 소리는 그대로예요.\"],\"electron\":\"45.8.2\",\"asar\":{\"path\":\"updates/app-1.11.0.asar\",\"size\":2872811,\"sha256\":\"be8a6b83f2e23b0cbb661806af17d553f845231a923fcfcef91a2b54beabc3c7\"}}",
+  "sig": "iwmEJEp9mfRnQ9AjHr3TtZRh92+bDq/WAH3X7znopCcPoXTxPWNjWQkhIHd7tJl/voSGkqFUFStfniojZp0ZBA=="
 }
