@@ -1,4 +1,4 @@
 {
-  "manifest": "{\"version\":\"1.11.1\",\"date\":\"12월 20일\",\"headline\":\"새 업데이트 방식으로 바뀌어요\",\"notes\":[\"이번 한 번만 설치 파일로 새로 설치해 주세요. 그다음부터는 CCCS 안에서 바로 업데이트돼요.\",\"미니 플레이어 오른쪽 위에 닫기 버튼이 생겼어요. 음악을 끄고 다시 틀거나 설정에서 바꾸면 다시 나와요.\",\"설정 › 음악에서 미니 플레이어 크기를 80%부터 140%까지 5단계로 골라요.\",\"통합 검색: 프로그램, Windows 설정, 웹사이트, 게임 소식을 한 번에 찾아요. '롤', '카톡' 같은 별명과 초성도 돼요.\",\"가사 싱크를 0.5초씩 맞출 수 있고, CCCS 볼륨은 노래가 나오는 앱 소리만 바꿔요.\"],\"electron\":\"999.0.0\",\"asar\":{\"path\":\"updates/app-1.11.1.asar\",\"size\":2876283,\"sha256\":\"0ac6b8183a140bfc273b477c04e98b3a47f21f4ffaf4acef5e784904762d4883\"}}",
-  "sig": "Lv/+xwUUq7q/FP7u5pLH78O8o3JvIphrNZePUsC+/lQlmVIw1LfpDDCKyZKA3Ias2P+IhzQ//PzrEfKObfhhBg=="
+  "manifest": "{\"version\":\"1.11.2\",\"date\":\"12월 20일\",\"headline\":\"새 업데이트 방식으로 바뀌어요\",\"notes\":[\"이번 한 번만 설치 파일로 새로 설치해 주세요. 그다음부터는 CCCS 안에서 바로 업데이트돼요.\",\"창 닫기 옆 '최소화'를 누르면 CCCS가 작업 표시줄로 내려가요. 작업 표시줄을 누르거나 단축키를 누르면 다시 열려요.\",\"큰 음악 플레이어를 켜 둔 채 내려도 미니 플레이어가 대신 떠요.\"],\"electron\":\"999.0.0\",\"asar\":{\"path\":\"updates/app-1.11.2.asar\",\"size\":2876710,\"sha256\":\"f6989717368fa40443e6171db60256aa9df5b62430b8397a59a28b7e413085e6\"}}",
+  "sig": "TgE+mjyjGqxvyp0cAAFcRZORETtt/snlW8tuPWMeUA9nPoP58+B4bay9IQL2Tj0irhvpt/sjU7HkTBapuak2Cg=="
 }
