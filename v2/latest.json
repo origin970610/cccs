@@ -1,4 +1,4 @@
 {
-  "manifest": "{\"version\":\"1.11.2\",\"date\":\"12월 20일\",\"headline\":\"아래쪽 바에 최소화 버튼이 생겼어요\",\"notes\":[\"창 닫기 옆 '최소화'를 누르면 CCCS가 작업 표시줄로 내려가요. 작업 표시줄을 누르거나 단축키를 누르면 다시 열려요.\",\"큰 음악 플레이어를 켜 둔 채 내려도 미니 플레이어가 대신 떠요.\"],\"electron\":\"45.8.2\",\"asar\":{\"path\":\"updates/app-1.11.2.asar\",\"size\":2876710,\"sha256\":\"f6989717368fa40443e6171db60256aa9df5b62430b8397a59a28b7e413085e6\"}}",
-  "sig": "FGRg04Bg2VcAspgmtdBgLOBG4QhN8uGEEHytuX69aRQ/uhoaHqiB2qk1CM8NYozu+Izkn0bVGfK76QgSpqqlBQ=="
+  "manifest": "{\"version\":\"1.12.0\",\"date\":\"12월 21일\",\"headline\":\"전체화면 모드가 생겼어요\",\"notes\":[\"아래 바의 '전체화면' 버튼이나 F11로 CCCS를 화면 전체에 배경화면처럼 띄울 수 있어요. Esc나 F11로 돌아와요.\",\"시계, 노래, 날씨, 오늘 게임, D-day, 새 소식, PC 상태를 한눈에 보여 줘요. 다른 창을 누르면 뒤로 물러나요.\",\"전환할 때 쫀득하게 늘어나고 줄어들어요. 튕기는 정도는 '쫀득함 강도'를 따라요.\",\"사운드 4종마다 전체화면 들어갈 때, 나올 때 소리가 새로 생겼어요.\"],\"electron\":\"45.8.2\",\"asar\":{\"path\":\"updates/app-1.12.0.asar\",\"size\":2989560,\"sha256\":\"026b6ffd7a789efb344b1428b9e0ea226c9770ab7ff622a3934c884b8659a332\"}}",
+  "sig": "WqIVRI21P+zPIxLO3tKuN7Wmm5awXJXB3I67jtH9GuT3bWYjO78On+CkaC1lM4X1itMZoBmStM5LQRgzvW9pAQ=="
 }
