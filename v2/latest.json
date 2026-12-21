@@ -1,4 +1,4 @@
 {
-  "manifest": "{\"version\":\"1.14.0\",\"date\":\"12월 21일\",\"headline\":\"전체화면에서 음악, 게임 화면을 바로 열 수 있어요\",\"notes\":[\"전체화면으로 바뀌거나 돌아올 때 CCCS 창이 깜빡이던 문제를 고쳤어요.\",\"전체화면 위쪽의 대시보드, 음악, 게임 탭이나 음악, 게임 아이콘을 누르면 그 화면이 크게 열려요. Esc를 누르면 대시보드로 돌아와요.\",\"게임 화면에서 가진 게임을 모두 볼 수 있어요. 많이 한 순, 이름 순으로 정렬하고 이름으로 찾을 수 있어요.\",\"레이아웃은 벤토와 홈 화면 중에 골라요. 음악이나 게임을 골라 두었다면 벤토로 바뀌어요.\"],\"electron\":\"45.8.2\",\"asar\":{\"path\":\"updates/app-1.14.0.asar\",\"size\":3109019,\"sha256\":\"bd88d413fa82ad8a82a805175f54bf89f3eb2e5c2d3f1764968ed21d04a9824e\"}}",
-  "sig": "MuDIcbug1mp2nROGoHW7t+QIgHLnqnli0vaVMLZR5Vml0HqVMfhQQ7FBfGUcieJXFhfp5rjFoikacF05DKEuDA=="
+  "manifest": "{\"version\":\"1.14.1\",\"date\":\"12월 21일\",\"headline\":\"전체화면으로 바뀔 때 깜빡이지 않아요\",\"notes\":[\"전체화면으로 바뀌거나 돌아올 때 CCCS 창이 잠깐 비어 보이거나 사라졌다 나타나던 문제를 고쳤어요.\"],\"electron\":\"45.8.2\",\"asar\":{\"path\":\"updates/app-1.14.1.asar\",\"size\":3109880,\"sha256\":\"480859e9775db0c364a5a7435a554de9c56f63039267184af7cad26d68a2e441\"}}",
+  "sig": "a1zS+6aasuml320vZQ+xp8daNSHnPKTgQINQXC2FkQD8Drq6+7Jek8pblZlr66AI7Aw8cUgrRTg8hZw2iPMHAg=="
 }
