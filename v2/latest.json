@@ -1,4 +1,4 @@
 {
-  "manifest": "{\"version\":\"1.14.1\",\"date\":\"12월 21일\",\"headline\":\"전체화면으로 바뀔 때 깜빡이지 않아요\",\"notes\":[\"전체화면으로 바뀌거나 돌아올 때 CCCS 창이 잠깐 비어 보이거나 사라졌다 나타나던 문제를 고쳤어요.\"],\"electron\":\"45.8.2\",\"asar\":{\"path\":\"updates/app-1.14.1.asar\",\"size\":3109880,\"sha256\":\"480859e9775db0c364a5a7435a554de9c56f63039267184af7cad26d68a2e441\"}}",
-  "sig": "a1zS+6aasuml320vZQ+xp8daNSHnPKTgQINQXC2FkQD8Drq6+7Jek8pblZlr66AI7Aw8cUgrRTg8hZw2iPMHAg=="
+  "manifest": "{\"version\":\"1.14.2\",\"date\":\"12월 21일\",\"headline\":\"전체화면 전환이 깜빡이지 않게 바뀌었어요\",\"notes\":[\"전체화면을 열 때 CCCS가 먼저 흐려지며 사라지고, 그 자리에서 전체화면이 커져요.\",\"돌아올 때는 전체화면이 CCCS 자리로 줄어들며 사라지고, 그다음 CCCS가 나타나요. 두 창이 겹치는 순간이 없어서 깜빡이지 않아요.\"],\"electron\":\"45.8.2\",\"asar\":{\"path\":\"updates/app-1.14.2.asar\",\"size\":3108730,\"sha256\":\"12cbdc77ff93611ebe595acba7aee30c7801c2ec918c72154d9802ebec588f6d\"}}",
+  "sig": "FpzBVbvvTXDfleC7YwzMldThB09F7dGR5mstHC2fkxI38Ez1ll4qWNqahCBbPHZCPJ8aRB7e1FVrvNfMheZFBA=="
 }
