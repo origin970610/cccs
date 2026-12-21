@@ -1,4 +1,4 @@
 {
-  "manifest": "{\"version\":\"1.14.2\",\"date\":\"12월 21일\",\"headline\":\"전체화면 전환이 깜빡이지 않게 바뀌었어요\",\"notes\":[\"전체화면을 열 때 CCCS가 먼저 흐려지며 사라지고, 그 자리에서 전체화면이 커져요.\",\"돌아올 때는 전체화면이 CCCS 자리로 줄어들며 사라지고, 그다음 CCCS가 나타나요. 두 창이 겹치는 순간이 없어서 깜빡이지 않아요.\"],\"electron\":\"45.8.2\",\"asar\":{\"path\":\"updates/app-1.14.2.asar\",\"size\":3108730,\"sha256\":\"12cbdc77ff93611ebe595acba7aee30c7801c2ec918c72154d9802ebec588f6d\"}}",
-  "sig": "FpzBVbvvTXDfleC7YwzMldThB09F7dGR5mstHC2fkxI38Ez1ll4qWNqahCBbPHZCPJ8aRB7e1FVrvNfMheZFBA=="
+  "manifest": "{\"version\":\"1.15.0\",\"date\":\"12월 21일\",\"headline\":\"크리스마스 테마가 생겼어요\",\"notes\":[\"설정 > 테마에서 '크리스마스'를 고르면 대리석과 샴페인 골드로 꾸민 호텔 로비 느낌으로 바뀌어요. 기본 모드와 전체화면 모두 적용돼요.\",\"크리스마스 테마로 켜면 금빛 종이 세 번 울리고 짧은 캐롤이 나오는 시작 애니메이션이 나와요. 소리 설정을 그대로 따라요.\"],\"electron\":\"45.8.2\",\"asar\":{\"path\":\"updates/app-1.15.0.asar\",\"size\":3161089,\"sha256\":\"e733de7fde6a8f079f8df59a0610e1c60ba50e18d7ad56a728a1a4b4734edd1f\"}}",
+  "sig": "sYvthQdHUjWclVKQk+2i7IwnJHVyWd1ujhYxheJ/6B5WfQwXJlWjNcdBvKdfgC0b/yqb39GdMmR63gm6BG0EAw=="
 }
