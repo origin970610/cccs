@@ -1,4 +1,4 @@
 {
-  "manifest": "{\"version\":\"1.15.0\",\"date\":\"12월 21일\",\"headline\":\"새 업데이트 방식으로 바뀌어요\",\"notes\":[\"이번 한 번만 설치 파일로 새로 설치해 주세요. 그다음부터는 CCCS 안에서 바로 업데이트돼요.\",\"설정 > 테마에서 '크리스마스'를 고르면 대리석과 샴페인 골드로 꾸민 호텔 로비 느낌으로 바뀌어요. 기본 모드와 전체화면 모두 적용돼요.\",\"크리스마스 테마로 켜면 금빛 종이 세 번 울리고 짧은 캐롤이 나오는 시작 애니메이션이 나와요. 소리 설정을 그대로 따라요.\"],\"electron\":\"999.0.0\",\"asar\":{\"path\":\"updates/app-1.15.0.asar\",\"size\":3161089,\"sha256\":\"e733de7fde6a8f079f8df59a0610e1c60ba50e18d7ad56a728a1a4b4734edd1f\"}}",
-  "sig": "FBAZe3zO79YA+LUgKz6VJUdi6Vvhw9opZWl0r+7sgmJr7ZYYe+/EZ7D83wRb6OxxmxoQIc3qCQjA2zxQymaMAA=="
+  "manifest": "{\"version\":\"1.15.1\",\"date\":\"12월 23일\",\"headline\":\"새 업데이트 방식으로 바뀌어요\",\"notes\":[\"이번 한 번만 설치 파일로 새로 설치해 주세요. 그다음부터는 CCCS 안에서 바로 업데이트돼요.\",\"D-DAY가 위젯 오른쪽으로 옮겨 왔어요. 이제 위젯이 두 줄, 세 줄로 늘어나도 아래가 잘리지 않아요.\",\"위젯이 네 줄 이상이면 아이콘이 조금 작아지고, 여섯 줄부터는 위젯 상자 안에서 스크롤해서 봐요.\",\"위젯을 빠르게 끌어 옮겨도 놓은 자리에 정확히 들어가요.\"],\"electron\":\"999.0.0\",\"asar\":{\"path\":\"updates/app-1.15.1.asar\",\"size\":3166547,\"sha256\":\"33f8de0b661a3ac3ef8543b3b8cd4ca5271a2b2be516b32d966fb2e0ea96f4e4\"}}",
+  "sig": "uhMBxbunPuGI+lm/sB2ql9wH4s3CuxCnV/qFEWADSWnXrMOVlMnbL+y58rJtam+v8u4YlpAXn6x9tqGRvgaHAQ=="
 }
