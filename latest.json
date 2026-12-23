@@ -1,4 +1,4 @@
 {
-  "manifest": "{\"version\":\"1.16.0\",\"date\":\"12월 23일\",\"headline\":\"새 업데이트 방식으로 바뀌어요\",\"notes\":[\"이번 한 번만 설치 파일로 새로 설치해 주세요. 그다음부터는 CCCS 안에서 바로 업데이트돼요.\",\"설정 창 맨 위에 찾기 칸이 생겼어요. 이름이나 초성(ㄴㅆ), ‘볼륨’ 같은 다른 말로 쳐도 찾고, 찾은 자리에서 바로 바꿀 수 있어요.\",\"메인 화면 검색에도 CCCS 설정이 나와요. ‘볼륨’을 치면 효과음 크기가 같이 나와서, 설정 창을 열지 않고 바꿔요.\",\"한/영 키를 깜빡해도 알아들어요. ‘zmrl’이라고 치면 ‘크기’를, ‘zmfha’라고 치면 크롬을 찾아요.\"],\"electron\":\"999.0.0\",\"asar\":{\"path\":\"updates/app-1.16.0.asar\",\"size\":3219844,\"sha256\":\"b8ef54d84e9db60ebab304e18ef558463703f1c8be22bfdf6aefe9299f5f76d8\"}}",
-  "sig": "Xc/BpleoGI5WPwLD3A0v5D1B3DgG9KzQSWcW4IbGcNv29rZYwbehw7jVIH2nAhC5n7ckOMozK+eijF68u/5iBQ=="
+  "manifest": "{\"version\":\"1.17.0\",\"date\":\"12월 23일\",\"headline\":\"새 업데이트 방식으로 바뀌어요\",\"notes\":[\"이번 한 번만 설치 파일로 새로 설치해 주세요. 그다음부터는 CCCS 안에서 바로 업데이트돼요.\",\"기능 안내가 생겼어요. 이번 업데이트 뒤 처음 켜면 아일랜드가 화면을 돌아다니며 주요 기능과 단축키를 1분 만에 보여 드려요. 딱 한 번만 나와요.\",\"보기만 하지 않고 직접 눌러 보면서 익혀요. Ctrl + Space로 불러오기, 아무 글자나 쳐서 찾기, F11 전체화면까지 그 자리에서 해 볼 수 있어요.\",\"다시 보고 싶으면 설정 › 일반에서 ‘기능 안내 다시 보기’를 누르세요. F1을 누르면 단축키만 모아서 보여 드려요.\"],\"electron\":\"999.0.0\",\"asar\":{\"path\":\"updates/app-1.17.0.asar\",\"size\":3866232,\"sha256\":\"5e71403250b3bf5c1827143f5da2cd12e76d5aefbbf4f409f85546259dc6684a\"}}",
+  "sig": "KgPDvwONiDu88b9ziGNjJ42RD2Jck/61nKSaPulACGh22lRPd1BRbCJFhh0raegduMlZo9ivzqt83URCVfJyCg=="
 }
