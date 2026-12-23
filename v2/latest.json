@@ -1,4 +1,4 @@
 {
-  "manifest": "{\"version\":\"1.17.1\",\"date\":\"12월 23일\",\"headline\":\"전체화면에서 위젯이 안 잘려요\",\"notes\":[\"전체화면에서 위젯이 많아도 끝이 잘리지 않아요. 한 줄에 다 안 들어가면 마우스 휠을 굴리거나 화살표를 눌러 넘겨요.\",\"‘홈 화면’ 배치에서 자리가 모자라 안 나오던 위젯도 이제 같은 방법으로 모두 볼 수 있어요.\"],\"electron\":\"45.8.2\",\"asar\":{\"path\":\"updates/app-1.17.1.asar\",\"size\":3873927,\"sha256\":\"acf1c86750c0c9e5656652f1ab87f80b01182bcea455f917a08e209f36b101b5\"}}",
-  "sig": "LUlvUaAdj665+J+i6Q3CIWgOLqmINpU3mqH0OznodoAMb5UjXRG0i7vYKBE4jxYNCt0epWYDknl46q9KO8T9AQ=="
+  "manifest": "{\"version\":\"1.18.0\",\"date\":\"12월 24일\",\"headline\":\"전체화면 D-day가 자정에 바로 바뀌어요\",\"notes\":[\"전체화면을 켜 둔 채로 자정이 지나면 D-day가 바로 하루 줄어요. 전에는 전체화면을 다시 켜야 바뀌었어요.\"],\"electron\":\"45.8.2\",\"asar\":{\"path\":\"updates/app-1.18.0.asar\",\"size\":5598345,\"sha256\":\"abc6755c8ccbaabb87bcb99c91ef95a333e48ca3fbebea59cab011528a778c7c\"}}",
+  "sig": "t3GXpMIIFkXjwQGdk/Raa6pb168nUBwni/p8i3xoXB3GjewBFNnsOQrt6uoSnUi1mPbIRd5yyydqcHYYuiDgBA=="
 }
