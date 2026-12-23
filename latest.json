@@ -1,4 +1,4 @@
 {
-  "manifest": "{\"version\":\"1.18.0\",\"date\":\"12월 24일\",\"headline\":\"새 업데이트 방식으로 바뀌어요\",\"notes\":[\"이번 한 번만 설치 파일로 새로 설치해 주세요. 그다음부터는 CCCS 안에서 바로 업데이트돼요.\",\"전체화면을 켜 둔 채로 자정이 지나면 D-day가 바로 하루 줄어요. 전에는 전체화면을 다시 켜야 바뀌었어요.\"],\"electron\":\"999.0.0\",\"asar\":{\"path\":\"updates/app-1.18.0.asar\",\"size\":5598345,\"sha256\":\"abc6755c8ccbaabb87bcb99c91ef95a333e48ca3fbebea59cab011528a778c7c\"}}",
-  "sig": "4G+AxOrQBBZ2o7Hfy/fePLgnr8b/YxUNpFCdKI/TfQeDevNhRGuJKg7gtVOUk1C9b9ReLyrVA7W+bQrrPmG/CQ=="
+  "manifest": "{\"version\":\"1.19.0\",\"date\":\"12월 24일\",\"headline\":\"새 업데이트 방식으로 바뀌어요\",\"notes\":[\"이번 한 번만 설치 파일로 새로 설치해 주세요. 그다음부터는 CCCS 안에서 바로 업데이트돼요.\",\"CCCS가 버벅이면 설정 › 일반 › 성능에서 저사양 모드를 켜 보세요. 흐르는 배경과 날씨 효과가 멈추고, 뿌옇게 비치는 효과와 창이 열리는 움직임이 줄어서 컴퓨터를 훨씬 덜 써요.\",\"끄면 쓰던 프레임, 쫀득함, 날씨 효과가 그대로 돌아와요. 아래쪽 바의 FPS 버튼에서도 켜고 끌 수 있고, 설정 찾기에서 ‘렉’이라고 쳐도 나와요.\",\"프레임을 ‘끄기’로 두면 음악 플레이어와 대기 화면도 이제 정말 멈춰요. 전에는 이 두 화면이 계속 움직여서 컴퓨터를 많이 썼어요.\",\"화이트 테마에서 게임 소식 맨 위 카드의 ‘패치 노트’ 글자가 안 보이던 것을 고쳤어요.\"],\"electron\":\"999.0.0\",\"asar\":{\"path\":\"updates/app-1.19.0.asar\",\"size\":5612999,\"sha256\":\"8023a5c3b7949572fd6457391e66b08c82a174897960781d8986e02e35d5257f\"}}",
+  "sig": "n4ncP2o9GbbAA/IdLcJKv70oufqPeXEvJqLFIK9CPAD5xZS3hBdovMKf8xAMsAvpBl8XF2prdW6xcnjAVyH3DQ=="
 }

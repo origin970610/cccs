@@ -1,4 +1,4 @@
 {
-  "manifest": "{\"version\":\"1.18.0\",\"date\":\"12월 24일\",\"headline\":\"전체화면 D-day가 자정에 바로 바뀌어요\",\"notes\":[\"전체화면을 켜 둔 채로 자정이 지나면 D-day가 바로 하루 줄어요. 전에는 전체화면을 다시 켜야 바뀌었어요.\"],\"electron\":\"45.8.2\",\"asar\":{\"path\":\"updates/app-1.18.0.asar\",\"size\":5598345,\"sha256\":\"abc6755c8ccbaabb87bcb99c91ef95a333e48ca3fbebea59cab011528a778c7c\"}}",
-  "sig": "t3GXpMIIFkXjwQGdk/Raa6pb168nUBwni/p8i3xoXB3GjewBFNnsOQrt6uoSnUi1mPbIRd5yyydqcHYYuiDgBA=="
+  "manifest": "{\"version\":\"1.19.0\",\"date\":\"12월 24일\",\"headline\":\"컴퓨터가 느릴 때 켜는 저사양 모드가 생겼어요\",\"notes\":[\"CCCS가 버벅이면 설정 › 일반 › 성능에서 저사양 모드를 켜 보세요. 흐르는 배경과 날씨 효과가 멈추고, 뿌옇게 비치는 효과와 창이 열리는 움직임이 줄어서 컴퓨터를 훨씬 덜 써요.\",\"끄면 쓰던 프레임, 쫀득함, 날씨 효과가 그대로 돌아와요. 아래쪽 바의 FPS 버튼에서도 켜고 끌 수 있고, 설정 찾기에서 ‘렉’이라고 쳐도 나와요.\",\"프레임을 ‘끄기’로 두면 음악 플레이어와 대기 화면도 이제 정말 멈춰요. 전에는 이 두 화면이 계속 움직여서 컴퓨터를 많이 썼어요.\",\"화이트 테마에서 게임 소식 맨 위 카드의 ‘패치 노트’ 글자가 안 보이던 것을 고쳤어요.\"],\"electron\":\"45.8.2\",\"asar\":{\"path\":\"updates/app-1.19.0.asar\",\"size\":5612999,\"sha256\":\"8023a5c3b7949572fd6457391e66b08c82a174897960781d8986e02e35d5257f\"}}",
+  "sig": "uYr6Kv/WLri6G4zGEOIZMr4CLKehSr7yquBL6B1WgTUqwv6QBTs0Y1GL+1C9LLEcsiKIV1B35te20Gz8sxiPCQ=="
 }
